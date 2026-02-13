@@ -84,6 +84,7 @@ Since API rate limits were encountered, synthetic data was generated to simulate
 - Realistic price fluctuations
 - Controlled volatility
 - Continuous streaming behaviour
+
 This ensures the pipeline can be tested at scale without API limitations.
 
 ## Technologies Used
