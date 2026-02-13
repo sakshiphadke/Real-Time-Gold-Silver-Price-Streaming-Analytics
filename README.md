@@ -2,6 +2,8 @@
 A real-time data engineering project that streams Gold (XAU) and Silver (XAG) prices into Azure Event Hub, processed them using Spark Structured Streaming and build analytical dashboards using Delta Lake (Medallion Architecture) on Azure Databricks.
 This project demonstrates end-to-end real-time data pipeline design using modern lakehouse principles.
 
+API used: https://www.goldapi.io/dashboard 
+
 ## Architecture Overview
 
 ### Data flow
